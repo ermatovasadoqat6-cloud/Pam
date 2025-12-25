@@ -1,0 +1,330 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1240px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.header-intro {
+    background: linear-gradient(to right, #53269D, #6D31D0);
+    align-items: center;
+}
+
+.header-intro_ul {
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin: 0;
+}
+
+li {
+    text-decoration-line: none;
+    list-style-type: none;
+}
+
+.close-btn {
+    background-image: url(./Combined\ Shape.png);
+}
+
+.open {
+    transform: translateY(0px);
+}
+
+.header-intro_get {
+    border: none;
+    background-color: #FFDB80;
+    border-radius: 50px;
+    color: #6D31D0;
+    padding: 6px 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    display: none;
+}
+
+.header-intro_hamburg {
+    width: 26px;
+    height: 24px;
+    background-image: url(./menu.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: none;
+    background-color: transparent;
+}
+
+.open {
+    transform: scale(1);
+    transition: scale 1.5s linear cubic-bezier(0.48, 0.46, 0.55, 0.67);
+}
+
+.header-intro_li {
+    margin-left: 170px;
+    display: flex;
+    gap: 15px;
+}
+
+/* .navbar { */
+transform: translateY(-350px);
+position: absolute;
+width: 100vW;
+left: 0;
+top: 69px;
+z-index: -2;
+background-color: #434364;
+text-align: center;
+padding-bottom: 20px;
+transition: tranform 0.6s linear;
+}
+
+.navbar {
+    display: none;
+}
+
+section {
+    background: linear-gradient(to bottom, #828CDE, #6D31D0);
+    padding-top: 33px;
+    padding-bottom: 33px;
+}
+
+/* .navbar_list { */
+display: flex;
+flex-direction: column;
+gap: 15px;
+list-style-type: none;
+padding: 0;
+margin: 0;
+}
+
+/* a {
+    list-style-type: none;
+    color: white;
+} */
+
+.card-box_title {
+    text-align: center;
+    color: white;
+    font-size: 37px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 500;
+    border-bottom: 3.5px solid #FDBFA3;
+}
+
+.card-box_card {
+    width: 335px;
+    border-radius: 20px;
+    background-color: white;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.card_family {
+    text-align: center;
+    margin-left: 90px;
+    color: #434364;
+    font-size: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 500;
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+.card_text {
+    margin-top: 0;
+    color: #434364;
+    text-align: center;
+    width: 300px;
+    margin-left: 15px;
+}
+
+.card_btn {
+    background: linear-gradient(to right, #FFEB80, #FDBFA3);
+    padding: 7px 13px;
+    color: #6D31D0;
+    border: none;
+    border-radius: 50px;
+    margin-left: 110px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.focus {
+    background-color: #828CDE;
+    padding-top: 5px;
+    padding-bottom: 9px;
+    color: white;
+}
+
+.text-box_pam {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@media only screen and (min-width:768px) {
+    .header-intro_get {
+        display: flex;
+    }
+
+    .header-intro_ul {
+        justify-content: space-between;
+    }
+
+    .card-box_title {
+        border-bottom: 3.5px solid #FDBFA3;
+        width: 300px;
+        margin-left: 200px;
+    }
+
+    .card-box_card {
+        width: 580px;
+        align-items: center;
+        border-radius: 30px;
+        margin-left: 75px;
+    }
+
+    .card_rasm {
+        width: 580px;
+    }
+
+    .card_family {
+        margin-left: 230px;
+    }
+
+    .card_text {
+        margin-left: 150px;
+    }
+
+    .text-box_pam1 {
+        margin-left: 240px;
+    }
+
+    .card_btn {
+        margin-left: 240px;
+    }
+
+    .text-box_flex {
+        display: flex;
+        margin-left: 300px;
+    }
+}
+
+@media only screen and (min-width:1000px) {
+    .card-box_title {
+        text-align: center;
+        color: white;
+        font-size: 37px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-weight: 500;
+        border-bottom: 3.5px solid #FDBFA3;
+    }
+
+    .card-box_card {
+        width: 335px;
+        border-radius: 20px;
+        background-color: white;
+        align-items: center;
+        padding-bottom: 20px;
+    }
+
+    .card_family {
+        text-align: center;
+        margin-left: 90px;
+        color: #434364;
+        font-size: 30px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-weight: 500;
+        width: 150px;
+        margin-bottom: 10px;
+    }
+
+    .card_text {
+        margin-top: 0;
+        color: #434364;
+        text-align: center;
+        width: 300px;
+        margin-left: 15px;
+    }
+
+    .card_btn {
+        background: linear-gradient(to right, #FFEB80, #FDBFA3);
+        padding: 7px 13px;
+        color: #6D31D0;
+        border: none;
+        border-radius: 50px;
+        margin-left: 110px;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .card_rasm {
+        width: 335px;
+    }
+
+    .card-box {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .card-box_title {
+        margin-left: 370px;
+    }
+
+    .text-box_pam {
+        display: none;
+    }
+
+    .text-box_pam1 {
+        margin-left: 400px;
+    }
+}
+
+@media only screen and (max-width:1240px) {
+    .navbar {
+        display: flex;
+    }
+
+    .header-intro_hamburg {
+        display: none;
+    }
+
+    a {
+        list-style-type: none;
+        color: white;
+        text-decoration-line: none;
+    }
+
+    .navbar_list {
+        display: flex;
+        gap: 20px;
+    }
+
+    .card-box {
+        flex-wrap: wrap;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .text-box_pam1 {
+        margin-left: 50px;
+    }
+
+    .text-box_pam {
+        display: flex;
+    }
+
+    .text-box {
+        display: flex;
+    }
+}
